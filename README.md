@@ -1,1 +1,1 @@
-# jojo-infinite-spin-3d
+# jojo-infinite-spin-bin
